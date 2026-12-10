@@ -1,6 +1,3 @@
-# Raw data (downloaded by the notebook, not stored in git)
-data/
-
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
